@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Prince Kumar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>Prince Kumar</strong>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact me</h1>
+    <p>Email: <a href="mailto:princerajkumar678@gmail.com">princerajkumar678@gmail.com</a><br>
+    <a href="https://github.com/mystery-create">GitHub</a> and <a href="https://leetcode.com/u/mysteryrazzz/">LeetCode</a></p>
+    <form class="card" id="form">
+      <label for="name">Your name</label>
+      <input id="name" required>
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" required></textarea>
+      <button class="btn" type="submit">Open in email app</button>
+    </form>
+  </main>
+
+  <footer>© 2026 Prince Kumar</footer>
+  <script>
+    document.getElementById("form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      const message = document.getElementById("message").value;
+      location.href = "mailto:princerajkumar678@gmail.com?subject=" +
+        encodeURIComponent("Message from " + name) +
+        "&body=" + encodeURIComponent(message);
+    });
+  </script>
+</body>
+</html>
